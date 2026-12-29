@@ -9,6 +9,8 @@ The project file, for use with [GameMaker 8.2](https://gm82.cherry-treehouse.com
 
 (This mod is virus-free, obviously.)
 
+**Hey, hey!** If you want more slight fixes and improvements, check out Zik the Green's continuation, [NSMF2012 Slightly-Fixed Plus Edition!](https://github.com/zikthegreen/NSMF2012SlightlyFixedPlus) (since my original version is essentially finished)
+
 ## Download
 
 [See the Releases page.](https://github.com/CST1229/NSMF2012SlightlyFixed/releases)
